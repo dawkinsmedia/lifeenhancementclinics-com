@@ -44,6 +44,90 @@ a {
   color: inherit;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--montana-sky);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.75rem;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  background: var(--montana-deep);
+  color: var(--white);
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+.google-reviews-badge-link {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.google-reviews-badge-link:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.interest-banner {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--cream-deep);
+  border-left: 3px solid var(--gold);
+  color: var(--ink);
+  font-size: 0.95rem;
+}
+
+.door-finder {
+  padding: 3.5rem 0;
+  background: var(--white);
+}
+
+.door-finder-panel {
+  margin-top: 1.5rem;
+  padding: 1.75rem;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.door-finder-prompt {
+  margin: 0 0 1.25rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.door-finder-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.door-finder-result {
+  margin: 1.25rem 0 0;
+}
+
+.door-finder-actions {
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  .sms-link {
+    display: inline-block;
+    margin-top: 0.35rem;
+  }
+}
+
 h1,
 h2,
 h3,
