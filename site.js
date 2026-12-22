@@ -66,6 +66,17 @@
     }
   }
 
+  const consultIframe = document.querySelector("#consult-form iframe");
+  if (consultIframe && interest) {
+    try {
+      const embedUrl = new URL(consultIframe.src);
+      embedUrl.searchParams.set("interest", interest);
+      consultIframe.src = embedUrl.toString();
+    } catch (_) {
+      /* keep default embed URL */
+    }
+  }
+
   const doorPanel = document.querySelector("[data-door-finder]");
   if (doorPanel) {
     const resultEl = doorPanel.querySelector("[data-door-result]");
